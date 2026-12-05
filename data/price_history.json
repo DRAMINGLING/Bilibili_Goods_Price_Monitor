@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T08:01:01.896952+08:00",
-    "price": 128.99,
-    "cluster_id": "10000000653",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000653&noTitleBar=1",
-    "product_id": "10000000653",
-    "product_type": "resell",
-    "product_name": "FuRyu Trio-Try-iT 泉此方 现货"
-  },
-  {
     "timestamp": "2026-11-05T08:02:40.494428+08:00",
     "price": 128.99,
     "cluster_id": "10000000653",
@@ -192699,13 +192690,13 @@
     "product_name": "FuRyu Trio-Try-iT 泉此方 现货"
   },
   {
-    "timestamp": "2026-11-05T08:00:51.242168+08:00",
-    "price": 74.91,
-    "cluster_id": "10000008690",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000008690&noTitleBar=1",
-    "product_id": "10000008690",
+    "timestamp": "2026-12-05T08:00:53.023434+08:00",
+    "price": 129.0,
+    "cluster_id": "10000000653",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000653&noTitleBar=1",
+    "product_id": "10000000653",
     "product_type": "resell",
-    "product_name": "FuRyu 泡面压 澄闪 现货"
+    "product_name": "FuRyu Trio-Try-iT 泉此方 现货"
   },
   {
     "timestamp": "2026-11-05T08:02:29.676958+08:00",
@@ -385282,6 +385273,15 @@
   },
   {
     "timestamp": "2026-12-05T07:58:35.038675+08:00",
+    "price": 74.0,
+    "cluster_id": "10000008690",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000008690&noTitleBar=1",
+    "product_id": "10000008690",
+    "product_type": "resell",
+    "product_name": "FuRyu 泡面压 澄闪 现货"
+  },
+  {
+    "timestamp": "2026-12-05T08:00:45.879126+08:00",
     "price": 74.0,
     "cluster_id": "10000008690",
     "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000008690&noTitleBar=1",
@@ -577891,6 +577891,15 @@
   },
   {
     "timestamp": "2026-12-05T07:58:44.205295+08:00",
+    "price": 109.0,
+    "cluster_id": "10000009511",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000009511&noTitleBar=1",
+    "product_id": "10000009511",
+    "product_type": "resell",
+    "product_name": "Sega PM 波奇 现货"
+  },
+  {
+    "timestamp": "2026-12-05T08:00:56.482179+08:00",
     "price": 109.0,
     "cluster_id": "10000009511",
     "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000009511&noTitleBar=1",
@@ -770553,6 +770562,15 @@
     "product_name": "TAITO AMP+ 伊蕾娜 现货"
   },
   {
+    "timestamp": "2026-12-05T08:01:03.364410+08:00",
+    "price": 124.0,
+    "cluster_id": "10000011221",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000011221&noTitleBar=1",
+    "product_id": "10000011221",
+    "product_type": "resell",
+    "product_name": "TAITO AMP+ 伊蕾娜 现货"
+  },
+  {
     "timestamp": "2026-11-05T08:01:12.778015+08:00",
     "price": 75.99,
     "cluster_id": "10000013380",
@@ -963135,13 +963153,13 @@
     "product_name": "Sega FIGURIZMa 义勇 预售"
   },
   {
-    "timestamp": "2026-11-05T08:00:56.586603+08:00",
-    "price": 99.99,
-    "cluster_id": "10000024408",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
-    "product_id": "10000024408",
+    "timestamp": "2026-12-05T08:00:59.911225+08:00",
+    "price": 77.0,
+    "cluster_id": "10000013380",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000013380&noTitleBar=1",
+    "product_id": "10000013380",
     "product_type": "resell",
-    "product_name": "BANPRESTO Re:0 雷姆 Sweet Angel ver. 预售"
+    "product_name": "Sega FIGURIZMa 义勇 预售"
   },
   {
     "timestamp": "2026-11-05T08:02:35.079266+08:00",
@@ -1155754,6 +1155772,15 @@
   },
   {
     "timestamp": "2026-12-05T07:58:38.129329+08:00",
+    "price": 129.0,
+    "cluster_id": "10000024408",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
+    "product_id": "10000024408",
+    "product_type": "resell",
+    "product_name": "BANPRESTO Re:0 雷姆 Sweet Angel ver. 预售"
+  },
+  {
+    "timestamp": "2026-12-05T08:00:49.613152+08:00",
     "price": 129.0,
     "cluster_id": "10000024408",
     "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
