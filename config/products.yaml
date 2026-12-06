@@ -161,3 +161,14 @@ products:
       price: 65
     price_type: "displayed"
     cooldown_hours: 1
+
+
+  - name: "Sega XStellar 海老冢智 预售"
+    enabled: true
+    url: "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000145&noTitleBar=1"
+    cluster_id: "10000000145"
+    condition:
+      type: "lte"
+      price: 60
+    price_type: "displayed"
+    cooldown_hours: 1
