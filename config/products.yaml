@@ -73,7 +73,7 @@ products:
     cooldown_hours: 1
     
   - name: "FuRyu Trio-Try-iT 泉此方 现货"
-    enabled: true
+    enabled: false
     url: "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000653&noTitleBar=1"
     cluster_id: "10000000653"
     condition:
