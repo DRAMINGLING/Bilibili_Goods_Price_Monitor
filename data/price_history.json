@@ -92349,13 +92349,13 @@
     "product_name": "Sega XStellar 海老冢智 预售"
   },
   {
-    "timestamp": "2026-11-21T06:16:35.782981+08:00",
-    "price": 129.0,
-    "cluster_id": "10000000653",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000653&noTitleBar=1",
-    "product_id": "10000000653",
+    "timestamp": "2026-12-21T06:16:41.319492+08:00",
+    "price": 69.94,
+    "cluster_id": "10000000145",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000000145&noTitleBar=1",
+    "product_id": "10000000145",
     "product_type": "resell",
-    "product_name": "FuRyu Trio-Try-iT 泉此方 现货"
+    "product_name": "Sega XStellar 海老冢智 预售"
   },
   {
     "timestamp": "2026-11-21T06:18:32.607864+08:00",
@@ -193822,15 +193822,6 @@
     "product_id": "10000000653",
     "product_type": "resell",
     "product_name": "FuRyu Trio-Try-iT 泉此方 现货"
-  },
-  {
-    "timestamp": "2026-11-21T06:16:25.554161+08:00",
-    "price": 73.87,
-    "cluster_id": "10000008690",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000008690&noTitleBar=1",
-    "product_id": "10000008690",
-    "product_type": "resell",
-    "product_name": "FuRyu 泡面压 澄闪 现货"
   },
   {
     "timestamp": "2026-11-21T06:18:23.946601+08:00",
@@ -387621,13 +387612,13 @@
     "product_name": "FuRyu 泡面压 澄闪 现货"
   },
   {
-    "timestamp": "2026-11-21T06:16:40.888591+08:00",
-    "price": 109.0,
-    "cluster_id": "10000009511",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000009511&noTitleBar=1",
-    "product_id": "10000009511",
+    "timestamp": "2026-12-21T06:16:25.161014+08:00",
+    "price": 74.0,
+    "cluster_id": "10000008690",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000008690&noTitleBar=1",
+    "product_id": "10000008690",
     "product_type": "resell",
-    "product_name": "Sega PM 波奇 现货"
+    "product_name": "FuRyu 泡面压 澄闪 现货"
   },
   {
     "timestamp": "2026-11-21T06:18:38.121918+08:00",
@@ -581446,6 +581437,15 @@
   },
   {
     "timestamp": "2026-12-21T06:14:31.984172+08:00",
+    "price": 88.0,
+    "cluster_id": "10000009511",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000009511&noTitleBar=1",
+    "product_id": "10000009511",
+    "product_type": "resell",
+    "product_name": "Sega PM 波奇 现货"
+  },
+  {
+    "timestamp": "2026-12-21T06:16:31.601903+08:00",
     "price": 88.0,
     "cluster_id": "10000009511",
     "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000009511&noTitleBar=1",
@@ -775323,6 +775323,15 @@
     "product_name": "TAITO AMP+ 伊蕾娜 现货"
   },
   {
+    "timestamp": "2026-12-21T06:16:38.080758+08:00",
+    "price": 120.0,
+    "cluster_id": "10000011221",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000011221&noTitleBar=1",
+    "product_id": "10000011221",
+    "product_type": "resell",
+    "product_name": "TAITO AMP+ 伊蕾娜 现货"
+  },
+  {
     "timestamp": "2026-11-21T06:16:46.056406+08:00",
     "price": 77.0,
     "cluster_id": "10000013380",
@@ -969156,13 +969165,13 @@
     "product_name": "Sega FIGURIZMa 义勇 预售"
   },
   {
-    "timestamp": "2026-11-21T06:16:30.664135+08:00",
-    "price": 95.0,
-    "cluster_id": "10000024408",
-    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
-    "product_id": "10000024408",
+    "timestamp": "2026-12-21T06:16:34.946059+08:00",
+    "price": 80.0,
+    "cluster_id": "10000013380",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000013380&noTitleBar=1",
+    "product_id": "10000013380",
     "product_type": "resell",
-    "product_name": "BANPRESTO Re:0 雷姆 Sweet Angel ver. 预售"
+    "product_name": "Sega FIGURIZMa 义勇 预售"
   },
   {
     "timestamp": "2026-11-21T06:18:28.274180+08:00",
@@ -1163026,6 +1163035,15 @@
   },
   {
     "timestamp": "2026-12-21T06:14:28.775352+08:00",
+    "price": 129.0,
+    "cluster_id": "10000024408",
+    "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
+    "product_id": "10000024408",
+    "product_type": "resell",
+    "product_name": "BANPRESTO Re:0 雷姆 Sweet Angel ver. 预售"
+  },
+  {
+    "timestamp": "2026-12-21T06:16:28.387792+08:00",
     "price": 129.0,
     "cluster_id": "10000024408",
     "url": "https://mall.bilibili.com/neul-next/resell/detail.html?clusterId=10000024408&noTitleBar=1",
